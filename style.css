@@ -1,0 +1,289 @@
+form {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 150px;
+    resize: none;
+}
+footer {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+footer h3 {
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+footer p {
+    color: white;
+}
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #eef6ff,
+        white
+    );
+}
+
+.small-title {
+    color: #1d70b8;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    color: #102a43;
+    font-size: 55px;
+    max-width: 800px;
+    margin: 20px auto;
+    line-height: 1.1;
+}
+
+.hero-text {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 19px;
+    color: #5c6b7a;
+}
+.header {position: sticky;
+top: 0;
+z-index: 1000;
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #102a43;
+}
+
+.logo span {
+    color: #1d70b8;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #102a43;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #1d70b8;
+}
+@media (max-width: 600px) {
+
+    .header {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .services {
+        flex-direction: column;
+    }
+
+    .service {
+        width: 100%;
+    }
+}
+.service button {
+    background-color: #123c69;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.service button:hover {
+    background-color: black;
+}
+.services {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.service {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+    text-align: center;
+}
+
+.service h3 {
+    color: #123c69;
+    font-size: 24px;
+}
+
+.service p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.service button {
+    background-color: #123c69;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+#apropos {
+    max-width: 900px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+#apropos h2 {
+    color: #102a43;
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+#apropos p:not(.small-title) {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.7;
+}
+.whatsapp {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 25px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.whatsapp:hover {
+    opacity: 0.85;
+}
+.footer {
+    background-color: #102a43;
+    color: white;
+    padding: 50px 8%;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer h3 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.footer h4 {
+    font-size: 18px;
+}
+
+.footer p {
+    color: #d9e2ec;
+}
+
+.footer a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+.footer a:hover {
+    color: #61b5ff;
+}
+
+.copyright {
+    background-color: #0b1f33;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #102a43;
+}
+
+.logo span {
+    color: #1d70b8;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #777;
+    margin-left: 5px;
+}
+.hero h1 {
+    animation: appear 1s ease-in;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+  }
